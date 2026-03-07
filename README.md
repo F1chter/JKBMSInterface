@@ -2,6 +2,8 @@
 
 An Arduino library for communicating with JK-BMS (Jikong Battery Management System) units via UART. This library provides easy access to battery data including cell voltages, current, temperature, and status information, **plus the ability to control charging and discharging**.
 
+**Disclaimer: This project was primarly developed using AI, and has had minimal deep testing beyond using them lightly in a few projects**
+
 ## Features
 
 - **Easy Integration** - Simple API with clean getter methods
