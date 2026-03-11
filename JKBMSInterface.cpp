@@ -277,8 +277,6 @@ void JKBMSInterface::parseRawData(uint8_t* data, int length) {
                 }
         }
     }
-    
-    _bmsData.dataValid = true;
 }
 
 // Public getter methods
