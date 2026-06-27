@@ -273,7 +273,7 @@ void JKBMSInterface::parseRawData(uint8_t* data, int length) {
                     _bmsData.current = current * 0.01f;
                 } else {
                     // Charge
-                    _bmsData.current = -(current & 0x07FF) * 0.01f;
+                    _bmsData.current = -(current & 0x7FFF) * 0.01f;
                 }
         }
     }
